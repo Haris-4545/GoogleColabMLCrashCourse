@@ -1,3 +1,2 @@
 # GoogleColabMLCrashCourse
-
-## My Machine Learning Exercises
+My Machine Learning Exercises
